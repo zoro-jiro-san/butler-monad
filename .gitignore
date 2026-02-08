@@ -1,0 +1,34 @@
+# Foundry
+cache/
+out/
+broadcast/
+
+# Environment (CRITICAL - DO NOT REMOVE)
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+lib/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# SDK
+sdk/dist/
+sdk/node_modules/
+
+# Logs
+*.log
+
+# Coverage
+lcov.info
+coverage/
+
+# Testing
+*.snap

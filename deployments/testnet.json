@@ -1,0 +1,16 @@
+{
+  "network": "monad_testnet",
+  "chainId": 10143,
+  "rpcUrl": "https://testnet-rpc.monad.xyz",
+  "deployer": "0x60CbB944aE5fbeBe57ce9f9B2C2BE1455E4c40d3",
+  "deployedAt": null,
+  "contracts": {
+    "Treasury": null,
+    "AgentWallet": null,
+    "USDCVault": null
+  },
+  "cctp": {
+    "TokenMessenger": "0x162c1859f35C31Ed7F55a5E13E8915bc9C4cF6A1",
+    "MessageTransmitter": "0xeFA4cbf51ad09f498Cee2ce7b81d98aA859d6d9b"
+  }
+}

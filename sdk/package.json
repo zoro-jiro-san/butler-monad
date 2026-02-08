@@ -1,0 +1,25 @@
+{
+  "name": "@butler/monad-sdk",
+  "version": "0.1.0",
+  "description": "TypeScript SDK for Butler Monad Treasury",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "lint": "eslint src/"
+  },
+  "dependencies": {
+    "ethers": "^6.9.0",
+    "viem": "^2.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "jest": "^29.0.0",
+    "@types/jest": "^29.0.0",
+    "ts-jest": "^29.0.0"
+  },
+  "keywords": ["monad", "treasury", "web3", "ethereum"],
+  "license": "MIT"
+}
